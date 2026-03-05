@@ -29,10 +29,5 @@ This project presents an interactive Sales Dashboard built in Microsoft Excel to
 6.Top 10 Sub-Categories by Sales
 7.Top 5 Product Containers by Sales
 
-
-
-Explore charts and KPIs to analyze sales performance.
-
-Project Objective
-
+**Project Objective**
 The goal of this project is to demonstrate data analysis and dashboard creation skills using Excel to transform raw sales data into meaningful business insights.
